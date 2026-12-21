@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 052 — Violet Slender Jasmine Cross">
+  <circle cx="45.46" cy="45.46" r="4.0" fill="#7644b3" stroke="#4a2575" stroke-width="1.35"/>
+  <circle cx="44.66" cy="44.66" r="1.4" fill="#e2ccff" fill-opacity="0.6"/>
+  <circle cx="18.54" cy="45.46" r="4.0" fill="#7644b3" stroke="#4a2575" stroke-width="1.35"/>
+  <circle cx="17.74" cy="44.66" r="1.4" fill="#e2ccff" fill-opacity="0.6"/>
+  <circle cx="18.54" cy="18.54" r="4.0" fill="#7644b3" stroke="#4a2575" stroke-width="1.35"/>
+  <circle cx="17.74" cy="17.74" r="1.4" fill="#e2ccff" fill-opacity="0.6"/>
+  <circle cx="45.46" cy="18.54" r="4.0" fill="#7644b3" stroke="#4a2575" stroke-width="1.35"/>
+  <circle cx="44.66" cy="17.74" r="1.4" fill="#e2ccff" fill-opacity="0.6"/>
+  <path d="M 35 32 C 46 41.2 54.5 35.86 60 32 C 54.5 28.14 46 22.8 35 32 Z" fill="#bc90f0" fill-opacity="0.93" stroke="#4a2575" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 38.8 32 C 46.02 36.6 51.59 33.93 55.2 32 C 51.59 30.07 46.02 27.4 38.8 32 Z" fill="#e2ccff" fill-opacity="0.52"/>
+  <path d="M 32 35 C 22.8 46 28.14 54.5 32 60 C 35.86 54.5 41.2 46 32 35 Z" fill="#bc90f0" fill-opacity="0.93" stroke="#4a2575" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 38.8 C 27.4 46.02 30.07 51.59 32 55.2 C 33.93 51.59 36.6 46.02 32 38.8 Z" fill="#e2ccff" fill-opacity="0.52"/>
+  <path d="M 29 32 C 18 22.8 9.5 28.14 4 32 C 9.5 35.86 18 41.2 29 32 Z" fill="#bc90f0" fill-opacity="0.93" stroke="#4a2575" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 25.2 32 C 17.98 27.4 12.41 30.07 8.8 32 C 12.41 33.93 17.98 36.6 25.2 32 Z" fill="#e2ccff" fill-opacity="0.52"/>
+  <path d="M 32 29 C 41.2 18 35.86 9.5 32 4 C 28.14 9.5 22.8 18 32 29 Z" fill="#bc90f0" fill-opacity="0.93" stroke="#4a2575" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 25.2 C 36.6 17.98 33.93 12.41 32 8.8 C 30.07 12.41 27.4 17.98 32 25.2 Z" fill="#e2ccff" fill-opacity="0.52"/>
+  <circle cx="32" cy="32" r="9.77" fill="#7644b3" stroke="#4a2575" stroke-width="1.35"/>
+  <circle cx="32" cy="32" r="6.6" fill="#9b67d9" stroke="#4a2575" stroke-width="1.2"/>
+  <circle cx="30.94" cy="30.94" r="4.09" fill="#e2ccff" fill-opacity="0.74"/>
+  <circle cx="30.15" cy="30.15" r="1.72" fill="#e2ccff"/>
+</svg>

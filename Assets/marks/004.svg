@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 004 — Mint Hydrangea Pinwheel">
+  <path d="M 32 28.5 C 46.8 18.63 50.08 7.82 41.5 5 C 31.44 6.88 23.42 20.27 32 28.5 Z" fill="#3ec29e" fill-opacity="0.92" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 24.5 C 39.5 18.41 43.15 11.74 38.8 10 C 33.7 11.16 27.65 19.43 32 24.5 Z" fill="#bff5e4" fill-opacity="0.48"/>
+  <path d="M 35.33 30.92 C 49.29 41.94 60.58 41.73 60.61 32.69 C 55.72 23.7 40.5 20.21 35.33 30.92 Z" fill="#72debf" fill-opacity="0.92" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 39.13 29.68 C 47.24 34.93 54.71 36.34 55.02 31.67 C 52.35 27.18 42.62 23.98 39.13 29.68 Z" fill="#bff5e4" fill-opacity="0.48"/>
+  <path d="M 34.06 34.83 C 27.89 51.52 31.58 62.19 40.18 59.43 C 47.22 51.99 45.84 36.44 34.06 34.83 Z" fill="#3ec29e" fill-opacity="0.92" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 36.41 38.07 C 33.92 47.4 34.89 54.94 39.43 53.8 C 42.87 49.86 42.91 39.62 36.41 38.07 Z" fill="#bff5e4" fill-opacity="0.48"/>
+  <path d="M 29.94 34.83 C 12.17 34.12 3.16 40.93 8.44 48.26 C 17.69 52.65 32.05 46.53 29.94 34.83 Z" fill="#72debf" fill-opacity="0.92" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 27.59 38.07 C 17.94 38.59 11.07 41.84 13.57 45.8 C 18.38 47.86 28.13 44.73 27.59 38.07 Z" fill="#bff5e4" fill-opacity="0.48"/>
+  <path d="M 28.67 30.92 C 23.86 13.79 14.59 7.33 9.26 14.62 C 7.94 24.77 18.2 36.54 28.67 30.92 Z" fill="#3ec29e" fill-opacity="0.92" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 24.87 29.68 C 21.39 20.67 16.18 15.14 13.18 18.73 C 12.71 23.94 18.7 32.25 24.87 29.68 Z" fill="#bff5e4" fill-opacity="0.48"/>
+  <circle cx="32" cy="32" r="6" fill="#249477" stroke="#135e4b" stroke-width="1.35"/>
+  <circle cx="31.04" cy="31.04" r="3.72" fill="#bff5e4" fill-opacity="0.72"/>
+  <circle cx="30.32" cy="30.32" r="1.56" fill="#bff5e4"/>
+</svg>

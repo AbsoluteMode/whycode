@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 041 — Violet Scalloped Clover-Cup">
+  <path d="M 32 36 C 14.64 50.72 17.74 59 32 59 C 46.26 59 49.36 50.72 32 36 Z" fill="#bc90f0" fill-opacity="0.93" stroke="#4a2575" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 39.5 C 22.39 48.74 25.18 54.4 32 54.4 C 38.82 54.4 41.61 48.74 32 39.5 Z" fill="#e2ccff" fill-opacity="0.52"/>
+  <circle cx="32" cy="49.55" r="2.0" fill="#e2ccff" fill-opacity="0.78"/>
+  <path d="M 28.54 30 C 24.47 7.61 15.75 6.15 8.62 18.5 C 1.49 30.85 7.11 37.67 28.54 30 Z" fill="#bc90f0" fill-opacity="0.93" stroke="#4a2575" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 25.5 28.25 C 22.31 15.31 16.01 14.89 12.6 20.8 C 9.19 26.71 12.7 31.95 25.5 28.25 Z" fill="#e2ccff" fill-opacity="0.52"/>
+  <circle cx="16.8" cy="23.22" r="2.0" fill="#e2ccff" fill-opacity="0.78"/>
+  <path d="M 35.46 30 C 56.89 37.67 62.51 30.85 55.38 18.5 C 48.25 6.15 39.53 7.61 35.46 30 Z" fill="#bc90f0" fill-opacity="0.93" stroke="#4a2575" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 38.5 28.25 C 51.3 31.95 54.81 26.71 51.4 20.8 C 47.99 14.89 41.69 15.31 38.5 28.25 Z" fill="#e2ccff" fill-opacity="0.52"/>
+  <circle cx="47.2" cy="23.22" r="2.0" fill="#e2ccff" fill-opacity="0.78"/>
+  <circle cx="32" cy="32" r="8.06" fill="#7644b3" stroke="#4a2575" stroke-width="1.35"/>
+  <circle cx="32" cy="32" r="4.46" fill="#e2ccff" stroke="#4a2575" stroke-width="1.1"/>
+</svg>

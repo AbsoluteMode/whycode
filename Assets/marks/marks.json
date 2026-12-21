@@ -1,0 +1,802 @@
+[
+  {
+    "file": "marks/001.svg",
+    "hue": "Coral",
+    "base_color": "#ea6e5d",
+    "symmetry": "3-fold",
+    "petal_family": "lotus",
+    "name": "Tri-Lotus Bloom"
+  },
+  {
+    "file": "marks/002.svg",
+    "hue": "Amber",
+    "base_color": "#eb9e34",
+    "symmetry": "5-fold",
+    "petal_family": "scallop",
+    "name": "Sunburst Scallop"
+  },
+  {
+    "file": "marks/003.svg",
+    "hue": "Leaf",
+    "base_color": "#6bb84f",
+    "symmetry": "bilateral",
+    "petal_family": "wing",
+    "name": "Twin-Wing Sprout"
+  },
+  {
+    "file": "marks/004.svg",
+    "hue": "Mint",
+    "base_color": "#3ec29e",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Hydrangea Pinwheel"
+  },
+  {
+    "file": "marks/005.svg",
+    "hue": "Teal",
+    "base_color": "#3ca3c4",
+    "symmetry": "bilateral",
+    "petal_family": "fan",
+    "name": "Crested Shell Fan"
+  },
+  {
+    "file": "marks/006.svg",
+    "hue": "Cobalt",
+    "base_color": "#647de3",
+    "symmetry": "4-fold",
+    "petal_family": "pointed",
+    "name": "Crown Quatrefoil"
+  },
+  {
+    "file": "marks/007.svg",
+    "hue": "Violet",
+    "base_color": "#9b67d9",
+    "symmetry": "7-fold",
+    "petal_family": "ruffled",
+    "name": "Layered Dahlia Cup"
+  },
+  {
+    "file": "marks/008.svg",
+    "hue": "Rose",
+    "base_color": "#de5f99",
+    "symmetry": "bilateral",
+    "petal_family": "wing",
+    "name": "Horizontal Wing Blossom"
+  },
+  {
+    "file": "marks/009.svg",
+    "hue": "Leaf",
+    "base_color": "#6bb84f",
+    "symmetry": "4-fold",
+    "petal_family": "notched",
+    "name": "Diagonal Dogwood"
+  },
+  {
+    "file": "marks/010.svg",
+    "hue": "Mint",
+    "base_color": "#3ec29e",
+    "symmetry": "5-fold",
+    "petal_family": "notched",
+    "name": "Sakura Five-Bloom"
+  },
+  {
+    "file": "marks/011.svg",
+    "hue": "Teal",
+    "base_color": "#3ca3c4",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Tri-Blade Windmill"
+  },
+  {
+    "file": "marks/012.svg",
+    "hue": "Cobalt",
+    "base_color": "#647de3",
+    "symmetry": "6-fold",
+    "petal_family": "pointed",
+    "name": "Six-Star Narcissus"
+  },
+  {
+    "file": "marks/013.svg",
+    "hue": "Violet",
+    "base_color": "#9b67d9",
+    "symmetry": "bilateral",
+    "petal_family": "lotus",
+    "name": "Imperial Tulip Cup"
+  },
+  {
+    "file": "marks/014.svg",
+    "hue": "Crimson",
+    "base_color": "#e04c65",
+    "symmetry": "bilateral",
+    "petal_family": "pointed",
+    "name": "Classic Iris Fleur"
+  },
+  {
+    "file": "marks/015.svg",
+    "hue": "Gold",
+    "base_color": "#deb42f",
+    "symmetry": "3-fold",
+    "petal_family": "pointed",
+    "name": "Inverted Trillium"
+  },
+  {
+    "file": "marks/016.svg",
+    "hue": "Lime",
+    "base_color": "#9bc740",
+    "symmetry": "4-fold",
+    "petal_family": "notched",
+    "name": "Dogwood Cross"
+  },
+  {
+    "file": "marks/017.svg",
+    "hue": "Orchid",
+    "base_color": "#cc60d4",
+    "symmetry": "4-fold",
+    "petal_family": "pointed",
+    "name": "Compass Lily-X"
+  },
+  {
+    "file": "marks/018.svg",
+    "hue": "Coral",
+    "base_color": "#ea6e5d",
+    "symmetry": "4-fold",
+    "petal_family": "flared",
+    "name": "Chalice Quatrefoil"
+  },
+  {
+    "file": "marks/019.svg",
+    "hue": "Amber",
+    "base_color": "#eb9e34",
+    "symmetry": "4-fold",
+    "petal_family": "flared",
+    "name": "Diagonal Chalice-X"
+  },
+  {
+    "file": "marks/020.svg",
+    "hue": "Leaf",
+    "base_color": "#6bb84f",
+    "symmetry": "5-fold",
+    "petal_family": "pointed",
+    "name": "Frangipani Star"
+  },
+  {
+    "file": "marks/021.svg",
+    "hue": "Teal",
+    "base_color": "#3ca3c4",
+    "symmetry": "8-fold",
+    "petal_family": "scallop",
+    "name": "Eight-Petal Marigold"
+  },
+  {
+    "file": "marks/022.svg",
+    "hue": "Violet",
+    "base_color": "#9b67d9",
+    "symmetry": "bilateral",
+    "petal_family": "wing",
+    "name": "Swallowtail Blossom"
+  },
+  {
+    "file": "marks/023.svg",
+    "hue": "Rose",
+    "base_color": "#de5f99",
+    "symmetry": "bilateral",
+    "petal_family": "lotus",
+    "name": "Vertical Twin-Magnolia"
+  },
+  {
+    "file": "marks/024.svg",
+    "hue": "Crimson",
+    "base_color": "#e04c65",
+    "symmetry": "3-fold",
+    "petal_family": "notched",
+    "name": "Sakura Trefoil"
+  },
+  {
+    "file": "marks/025.svg",
+    "hue": "Gold",
+    "base_color": "#deb42f",
+    "symmetry": "4-fold",
+    "petal_family": "scallop",
+    "name": "Pearl-Bell Cross"
+  },
+  {
+    "file": "marks/026.svg",
+    "hue": "Lime",
+    "base_color": "#9bc740",
+    "symmetry": "4-fold",
+    "petal_family": "lotus",
+    "name": "Star-Sepal Clover-X"
+  },
+  {
+    "file": "marks/027.svg",
+    "hue": "Orchid",
+    "base_color": "#cc60d4",
+    "symmetry": "5-fold",
+    "petal_family": "flared",
+    "name": "Five-Bell Campanula"
+  },
+  {
+    "file": "marks/028.svg",
+    "hue": "Leaf",
+    "base_color": "#6bb84f",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Quad-Vortex Camellia"
+  },
+  {
+    "file": "marks/029.svg",
+    "hue": "Mint",
+    "base_color": "#3ec29e",
+    "symmetry": "6-fold",
+    "petal_family": "notched",
+    "name": "Six-Cleft Cosmos"
+  },
+  {
+    "file": "marks/030.svg",
+    "hue": "Cobalt",
+    "base_color": "#647de3",
+    "symmetry": "bilateral",
+    "petal_family": "notched",
+    "name": "Sakura Floral Bow"
+  },
+  {
+    "file": "marks/031.svg",
+    "hue": "Rose",
+    "base_color": "#de5f99",
+    "symmetry": "3-fold",
+    "petal_family": "flared",
+    "name": "Imperial Chalice Triad"
+  },
+  {
+    "file": "marks/032.svg",
+    "hue": "Crimson",
+    "base_color": "#e04c65",
+    "symmetry": "4-fold",
+    "petal_family": "ruffled",
+    "name": "Bell-Neck Mallow Cross"
+  },
+  {
+    "file": "marks/033.svg",
+    "hue": "Gold",
+    "base_color": "#deb42f",
+    "symmetry": "4-fold",
+    "petal_family": "ruffled",
+    "name": "Diagonal Mallow-X"
+  },
+  {
+    "file": "marks/034.svg",
+    "hue": "Lime",
+    "base_color": "#9bc740",
+    "symmetry": "5-fold",
+    "petal_family": "lotus",
+    "name": "Buttercup Five-Cup"
+  },
+  {
+    "file": "marks/035.svg",
+    "hue": "Orchid",
+    "base_color": "#cc60d4",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Six-Blade Jasmine Swirl"
+  },
+  {
+    "file": "marks/036.svg",
+    "hue": "Coral",
+    "base_color": "#ea6e5d",
+    "symmetry": "5-fold",
+    "petal_family": "ruffled",
+    "name": "Five-Crest Mallow"
+  },
+  {
+    "file": "marks/037.svg",
+    "hue": "Amber",
+    "base_color": "#eb9e34",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Reverse 5-Blade Drift"
+  },
+  {
+    "file": "marks/038.svg",
+    "hue": "Leaf",
+    "base_color": "#6bb84f",
+    "symmetry": "8-fold",
+    "petal_family": "pointed",
+    "name": "Alternating Aster-8"
+  },
+  {
+    "file": "marks/039.svg",
+    "hue": "Mint",
+    "base_color": "#3ec29e",
+    "symmetry": "bilateral",
+    "petal_family": "fan",
+    "name": "Ginkgo Seven-Fan"
+  },
+  {
+    "file": "marks/040.svg",
+    "hue": "Cobalt",
+    "base_color": "#647de3",
+    "symmetry": "bilateral",
+    "petal_family": "pointed",
+    "name": "Slender Lotus Flame"
+  },
+  {
+    "file": "marks/041.svg",
+    "hue": "Violet",
+    "base_color": "#9b67d9",
+    "symmetry": "3-fold",
+    "petal_family": "scallop",
+    "name": "Scalloped Clover-Cup"
+  },
+  {
+    "file": "marks/042.svg",
+    "hue": "Rose",
+    "base_color": "#de5f99",
+    "symmetry": "4-fold",
+    "petal_family": "lotus",
+    "name": "Double-Tier Camellia"
+  },
+  {
+    "file": "marks/043.svg",
+    "hue": "Crimson",
+    "base_color": "#e04c65",
+    "symmetry": "4-fold",
+    "petal_family": "scallop",
+    "name": "Open-Sinus Scallop-X"
+  },
+  {
+    "file": "marks/044.svg",
+    "hue": "Gold",
+    "base_color": "#deb42f",
+    "symmetry": "5-fold",
+    "petal_family": "notched",
+    "name": "Inverted Sakura-5"
+  },
+  {
+    "file": "marks/045.svg",
+    "hue": "Lime",
+    "base_color": "#9bc740",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Crowned 4-Blade Rotor"
+  },
+  {
+    "file": "marks/046.svg",
+    "hue": "Orchid",
+    "base_color": "#cc60d4",
+    "symmetry": "6-fold",
+    "petal_family": "flared",
+    "name": "Six-Bell Amaryllis"
+  },
+  {
+    "file": "marks/047.svg",
+    "hue": "Coral",
+    "base_color": "#ea6e5d",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Reverse Tri-Swirl"
+  },
+  {
+    "file": "marks/048.svg",
+    "hue": "Amber",
+    "base_color": "#eb9e34",
+    "symmetry": "8-fold",
+    "petal_family": "lotus",
+    "name": "Double-Ring Zinnia-8"
+  },
+  {
+    "file": "marks/049.svg",
+    "hue": "Mint",
+    "base_color": "#3ec29e",
+    "symmetry": "bilateral",
+    "petal_family": "pointed",
+    "name": "Pointed Orchid-Bow"
+  },
+  {
+    "file": "marks/050.svg",
+    "hue": "Teal",
+    "base_color": "#3ca3c4",
+    "symmetry": "bilateral",
+    "petal_family": "notched",
+    "name": "Sakura Lantern"
+  },
+  {
+    "file": "marks/051.svg",
+    "hue": "Cobalt",
+    "base_color": "#647de3",
+    "symmetry": "3-fold",
+    "petal_family": "lotus",
+    "name": "Double-Tier Tri-Camellia"
+  },
+  {
+    "file": "marks/052.svg",
+    "hue": "Violet",
+    "base_color": "#9b67d9",
+    "symmetry": "4-fold",
+    "petal_family": "pointed",
+    "name": "Slender Jasmine Cross"
+  },
+  {
+    "file": "marks/053.svg",
+    "hue": "Rose",
+    "base_color": "#de5f99",
+    "symmetry": "4-fold",
+    "petal_family": "pointed",
+    "name": "Twin-Star Jasmine-X"
+  },
+  {
+    "file": "marks/054.svg",
+    "hue": "Crimson",
+    "base_color": "#e04c65",
+    "symmetry": "5-fold",
+    "petal_family": "pointed",
+    "name": "Inverted Lily-5"
+  },
+  {
+    "file": "marks/055.svg",
+    "hue": "Gold",
+    "base_color": "#deb42f",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Crowned 5-Blade Vortex"
+  },
+  {
+    "file": "marks/056.svg",
+    "hue": "Lime",
+    "base_color": "#9bc740",
+    "symmetry": "6-fold",
+    "petal_family": "ruffled",
+    "name": "Six-Crest Camellia"
+  },
+  {
+    "file": "marks/057.svg",
+    "hue": "Orchid",
+    "base_color": "#cc60d4",
+    "symmetry": "bilateral",
+    "petal_family": "flared",
+    "name": "Drooping Bellflower"
+  },
+  {
+    "file": "marks/058.svg",
+    "hue": "Coral",
+    "base_color": "#ea6e5d",
+    "symmetry": "8-fold",
+    "petal_family": "flared",
+    "name": "Eight-Cup Chrysanthemum"
+  },
+  {
+    "file": "marks/059.svg",
+    "hue": "Amber",
+    "base_color": "#eb9e34",
+    "symmetry": "bilateral",
+    "petal_family": "pointed",
+    "name": "Lotus Pointed Chalice"
+  },
+  {
+    "file": "marks/060.svg",
+    "hue": "Teal",
+    "base_color": "#3ca3c4",
+    "symmetry": "3-fold",
+    "petal_family": "ruffled",
+    "name": "Ruffled Tri-Anemone"
+  },
+  {
+    "file": "marks/061.svg",
+    "hue": "Violet",
+    "base_color": "#9b67d9",
+    "symmetry": "4-fold",
+    "petal_family": "notched",
+    "name": "Swallowtail Cosmos-X"
+  },
+  {
+    "file": "marks/062.svg",
+    "hue": "Rose",
+    "base_color": "#de5f99",
+    "symmetry": "5-fold",
+    "petal_family": "scallop",
+    "name": "Slender Inverted Scallop"
+  },
+  {
+    "file": "marks/063.svg",
+    "hue": "Crimson",
+    "base_color": "#e04c65",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Slender 6-Blade Breeze"
+  },
+  {
+    "file": "marks/064.svg",
+    "hue": "Gold",
+    "base_color": "#deb42f",
+    "symmetry": "6-fold",
+    "petal_family": "lotus",
+    "name": "Alternating Six-Lotus"
+  },
+  {
+    "file": "marks/065.svg",
+    "hue": "Lime",
+    "base_color": "#9bc740",
+    "symmetry": "bilateral",
+    "petal_family": "notched",
+    "name": "Sakura Three-Fan"
+  },
+  {
+    "file": "marks/066.svg",
+    "hue": "Orchid",
+    "base_color": "#cc60d4",
+    "symmetry": "bilateral",
+    "petal_family": "ruffled",
+    "name": "Ruffled Double-Bow"
+  },
+  {
+    "file": "marks/067.svg",
+    "hue": "Coral",
+    "base_color": "#ea6e5d",
+    "symmetry": "bilateral",
+    "petal_family": "fan",
+    "name": "Hanging Shell Fan"
+  },
+  {
+    "file": "marks/068.svg",
+    "hue": "Amber",
+    "base_color": "#eb9e34",
+    "symmetry": "bilateral",
+    "petal_family": "fan",
+    "name": "Twin-Fan Garland"
+  },
+  {
+    "file": "marks/069.svg",
+    "hue": "Leaf",
+    "base_color": "#6bb84f",
+    "symmetry": "bilateral",
+    "petal_family": "flared",
+    "name": "Double-Bell Pagoda"
+  },
+  {
+    "file": "marks/070.svg",
+    "hue": "Mint",
+    "base_color": "#3ec29e",
+    "symmetry": "3-fold",
+    "petal_family": "pointed",
+    "name": "Fleur-Lily Triad"
+  },
+  {
+    "file": "marks/071.svg",
+    "hue": "Teal",
+    "base_color": "#3ca3c4",
+    "symmetry": "4-fold",
+    "petal_family": "notched",
+    "name": "Inner-Tier Sakura Cross"
+  },
+  {
+    "file": "marks/072.svg",
+    "hue": "Cobalt",
+    "base_color": "#647de3",
+    "symmetry": "4-fold",
+    "petal_family": "flared",
+    "name": "Bell-Tip Diagonal"
+  },
+  {
+    "file": "marks/073.svg",
+    "hue": "Violet",
+    "base_color": "#9b67d9",
+    "symmetry": "5-fold",
+    "petal_family": "flared",
+    "name": "Star-Chalice Five"
+  },
+  {
+    "file": "marks/074.svg",
+    "hue": "Rose",
+    "base_color": "#de5f99",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Plump 4-Blade Cyclone"
+  },
+  {
+    "file": "marks/075.svg",
+    "hue": "Crimson",
+    "base_color": "#e04c65",
+    "symmetry": "8-fold",
+    "petal_family": "notched",
+    "name": "Eight-Cleft Dahlia"
+  },
+  {
+    "file": "marks/076.svg",
+    "hue": "Gold",
+    "base_color": "#deb42f",
+    "symmetry": "bilateral",
+    "petal_family": "comma",
+    "name": "Twin-Sprout Crown"
+  },
+  {
+    "file": "marks/077.svg",
+    "hue": "Lime",
+    "base_color": "#9bc740",
+    "symmetry": "bilateral",
+    "petal_family": "comma",
+    "name": "Curved Ribbon Moth"
+  },
+  {
+    "file": "marks/078.svg",
+    "hue": "Orchid",
+    "base_color": "#cc60d4",
+    "symmetry": "bilateral",
+    "petal_family": "pointed",
+    "name": "Lily Spear-Bloom"
+  },
+  {
+    "file": "marks/079.svg",
+    "hue": "Coral",
+    "base_color": "#ea6e5d",
+    "symmetry": "bilateral",
+    "petal_family": "flared",
+    "name": "Flared Twin-Trumpet"
+  },
+  {
+    "file": "marks/080.svg",
+    "hue": "Amber",
+    "base_color": "#eb9e34",
+    "symmetry": "bilateral",
+    "petal_family": "ruffled",
+    "name": "Ruffled Vertical Crest"
+  },
+  {
+    "file": "marks/081.svg",
+    "hue": "Leaf",
+    "base_color": "#6bb84f",
+    "symmetry": "3-fold",
+    "petal_family": "notched",
+    "name": "Inverted Sakura Triad"
+  },
+  {
+    "file": "marks/082.svg",
+    "hue": "Mint",
+    "base_color": "#3ec29e",
+    "symmetry": "4-fold",
+    "petal_family": "flared",
+    "name": "Trumpet Quatrefoil"
+  },
+  {
+    "file": "marks/083.svg",
+    "hue": "Teal",
+    "base_color": "#3ca3c4",
+    "symmetry": "4-fold",
+    "petal_family": "lotus",
+    "name": "Crowned Star-Diamond"
+  },
+  {
+    "file": "marks/084.svg",
+    "hue": "Cobalt",
+    "base_color": "#647de3",
+    "symmetry": "5-fold",
+    "petal_family": "lotus",
+    "name": "Pearl-Ring Primrose"
+  },
+  {
+    "file": "marks/085.svg",
+    "hue": "Violet",
+    "base_color": "#9b67d9",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Twin-Ring 3-Blade Swirl"
+  },
+  {
+    "file": "marks/086.svg",
+    "hue": "Rose",
+    "base_color": "#de5f99",
+    "symmetry": "6-fold",
+    "petal_family": "scallop",
+    "name": "Six-Shell Rosette"
+  },
+  {
+    "file": "marks/087.svg",
+    "hue": "Crimson",
+    "base_color": "#e04c65",
+    "symmetry": "bilateral",
+    "petal_family": "ruffled",
+    "name": "Peony Chalice Cup"
+  },
+  {
+    "file": "marks/088.svg",
+    "hue": "Gold",
+    "base_color": "#deb42f",
+    "symmetry": "bilateral",
+    "petal_family": "scallop",
+    "name": "Pearl-Cushion Orchid"
+  },
+  {
+    "file": "marks/089.svg",
+    "hue": "Lime",
+    "base_color": "#9bc740",
+    "symmetry": "bilateral",
+    "petal_family": "scallop",
+    "name": "Crowned Orchid Drop"
+  },
+  {
+    "file": "marks/090.svg",
+    "hue": "Orchid",
+    "base_color": "#cc60d4",
+    "symmetry": "3-fold",
+    "petal_family": "flared",
+    "name": "Open-Calyx Triad"
+  },
+  {
+    "file": "marks/091.svg",
+    "hue": "Coral",
+    "base_color": "#ea6e5d",
+    "symmetry": "bilateral",
+    "petal_family": "fan",
+    "name": "Twin-Tier Vertical Fan"
+  },
+  {
+    "file": "marks/092.svg",
+    "hue": "Amber",
+    "base_color": "#eb9e34",
+    "symmetry": "3-fold",
+    "petal_family": "scallop",
+    "name": "Pearl-Crown Trefoil"
+  },
+  {
+    "file": "marks/093.svg",
+    "hue": "Leaf",
+    "base_color": "#6bb84f",
+    "symmetry": "4-fold",
+    "petal_family": "lotus",
+    "name": "Crowned Orchid Cross"
+  },
+  {
+    "file": "marks/094.svg",
+    "hue": "Mint",
+    "base_color": "#3ec29e",
+    "symmetry": "4-fold",
+    "petal_family": "flared",
+    "name": "Open-Sinus Fleur-X"
+  },
+  {
+    "file": "marks/095.svg",
+    "hue": "Teal",
+    "base_color": "#3ca3c4",
+    "symmetry": "5-fold",
+    "petal_family": "pointed",
+    "name": "Five-Ray Star-Lily"
+  },
+  {
+    "file": "marks/096.svg",
+    "hue": "Cobalt",
+    "base_color": "#647de3",
+    "symmetry": "pinwheel",
+    "petal_family": "comma",
+    "name": "Pearl 5-Blade Pinwheel"
+  },
+  {
+    "file": "marks/097.svg",
+    "hue": "Crimson",
+    "base_color": "#e04c65",
+    "symmetry": "bilateral",
+    "petal_family": "wing",
+    "name": "Arch-Wing Butterfly"
+  },
+  {
+    "file": "marks/098.svg",
+    "hue": "Gold",
+    "base_color": "#deb42f",
+    "symmetry": "bilateral",
+    "petal_family": "comma",
+    "name": "Drooping Tear-Fleur"
+  },
+  {
+    "file": "marks/099.svg",
+    "hue": "Lime",
+    "base_color": "#9bc740",
+    "symmetry": "3-fold",
+    "petal_family": "ruffled",
+    "name": "Mallow Tri-Crown"
+  },
+  {
+    "file": "marks/100.svg",
+    "hue": "Orchid",
+    "base_color": "#cc60d4",
+    "symmetry": "4-fold",
+    "petal_family": "pointed",
+    "name": "Double-Star Quatrefoil"
+  }
+]

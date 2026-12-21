@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 067 — Coral Hanging Shell Fan">
+  <path d="M 33.58 16.23 C 39.51 32.54 47.51 35.75 51.7 30.39 C 55.89 25.03 50.84 18.04 33.58 16.23 Z" fill="#c94638" stroke="#862920" stroke-width="1.45"/>
+  <path d="M 37.52 19.31 C 41.3 27.98 45.91 29.68 47.76 27.31 C 49.61 24.95 46.84 20.89 37.52 19.31 Z" fill="#ffd0c7" fill-opacity="0.48"/>
+  <path d="M 30.42 16.23 C 13.16 18.04 8.11 25.03 12.3 30.39 C 16.49 35.75 24.49 32.54 30.42 16.23 Z" fill="#c94638" stroke="#862920" stroke-width="1.45"/>
+  <path d="M 26.48 19.31 C 17.16 20.89 14.39 24.95 16.24 27.31 C 18.09 29.68 22.7 27.98 26.48 19.31 Z" fill="#ffd0c7" fill-opacity="0.48"/>
+  <path d="M 32.88 16.8 C 33.02 38.09 39.92 46.74 46.03 43.76 C 52.14 40.78 49.56 30.02 32.88 16.8 Z" fill="#ea6e5d" stroke="#862920" stroke-width="1.45"/>
+  <path d="M 35.07 21.29 C 36.64 34.77 41.14 40.58 43.84 39.27 C 46.53 37.95 44.72 30.82 35.07 21.29 Z" fill="#ffd0c7" fill-opacity="0.48"/>
+  <path d="M 31.12 16.8 C 14.44 30.02 11.86 40.78 17.97 43.76 C 24.08 46.74 30.98 38.09 31.12 16.8 Z" fill="#ea6e5d" stroke="#862920" stroke-width="1.45"/>
+  <path d="M 28.93 21.29 C 19.28 30.82 17.47 37.95 20.16 39.27 C 22.86 40.58 27.36 34.77 28.93 21.29 Z" fill="#ffd0c7" fill-opacity="0.48"/>
+  <path d="M 32 17 C 22.8 39.4 25.2 52 32 52 C 38.8 52 41.2 39.4 32 17 Z" fill="#f79786" stroke="#862920" stroke-width="1.45"/>
+  <path d="M 32 22 C 27.5 38 29 47 32 47 C 35 47 36.5 38 32 22 Z" fill="#ffd0c7" fill-opacity="0.48"/>
+  <circle cx="32" cy="16" r="6.4" fill="#c94638" stroke="#862920" stroke-width="1.35"/>
+  <circle cx="30.98" cy="14.98" r="3.97" fill="#ffd0c7" fill-opacity="0.72"/>
+  <circle cx="30.21" cy="14.21" r="1.66" fill="#ffd0c7"/>
+</svg>

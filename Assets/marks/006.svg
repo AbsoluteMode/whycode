@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 006 — Cobalt Crown Quatrefoil">
+  <path d="M 34.83 34.83 C 35.46 47.06 44.73 49.68 47.2 47.2 C 49.68 44.73 47.06 35.46 34.83 34.83 Z" fill="#4459bd" stroke="#27357d" stroke-width="1.4"/>
+  <path d="M 29.17 34.83 C 16.94 35.46 14.32 44.73 16.8 47.2 C 19.27 49.68 28.54 47.06 29.17 34.83 Z" fill="#4459bd" stroke="#27357d" stroke-width="1.4"/>
+  <path d="M 29.17 29.17 C 28.54 16.94 19.27 14.32 16.8 16.8 C 14.32 19.27 16.94 28.54 29.17 29.17 Z" fill="#4459bd" stroke="#27357d" stroke-width="1.4"/>
+  <path d="M 34.83 29.17 C 47.06 28.54 49.68 19.27 47.2 16.8 C 44.73 14.32 35.46 16.94 34.83 29.17 Z" fill="#4459bd" stroke="#27357d" stroke-width="1.4"/>
+  <path d="M 35 32 C 46.76 45.5 59.5 37.2 59.5 32 C 59.5 26.8 46.76 18.5 35 32 Z" fill="#8fa6f7" fill-opacity="0.93" stroke="#27357d" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 39 32 C 46.44 38.8 54.5 34.2 54.5 32 C 54.5 29.8 46.44 25.2 39 32 Z" fill="#ccd7ff" fill-opacity="0.55"/>
+  <path d="M 32 35 C 18.5 46.76 26.8 59.5 32 59.5 C 37.2 59.5 45.5 46.76 32 35 Z" fill="#8fa6f7" fill-opacity="0.93" stroke="#27357d" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 32 39 C 25.2 46.44 29.8 54.5 32 54.5 C 34.2 54.5 38.8 46.44 32 39 Z" fill="#ccd7ff" fill-opacity="0.55"/>
+  <path d="M 29 32 C 17.24 18.5 4.5 26.8 4.5 32 C 4.5 37.2 17.24 45.5 29 32 Z" fill="#8fa6f7" fill-opacity="0.93" stroke="#27357d" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 25 32 C 17.56 25.2 9.5 29.8 9.5 32 C 9.5 34.2 17.56 38.8 25 32 Z" fill="#ccd7ff" fill-opacity="0.55"/>
+  <path d="M 32 29 C 45.5 17.24 37.2 4.5 32 4.5 C 26.8 4.5 18.5 17.24 32 29 Z" fill="#8fa6f7" fill-opacity="0.93" stroke="#27357d" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 32 25 C 38.8 17.56 34.2 9.5 32 9.5 C 29.8 9.5 25.2 17.56 32 25 Z" fill="#ccd7ff" fill-opacity="0.55"/>
+  <circle cx="32" cy="32" r="5.8" fill="#4459bd" stroke="#27357d" stroke-width="1.35"/>
+  <circle cx="31.07" cy="31.07" r="3.6" fill="#ccd7ff" fill-opacity="0.72"/>
+  <circle cx="30.38" cy="30.38" r="1.51" fill="#ccd7ff"/>
+</svg>

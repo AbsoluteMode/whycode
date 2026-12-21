@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 009 — Leaf Diagonal Dogwood">
+  <circle cx="32" cy="50.7" r="4.0" fill="#468c36" stroke="#265921" stroke-width="1.35"/>
+  <circle cx="31.2" cy="49.9" r="1.4" fill="#d1f5b8" fill-opacity="0.6"/>
+  <circle cx="13.3" cy="32" r="4.0" fill="#468c36" stroke="#265921" stroke-width="1.35"/>
+  <circle cx="12.5" cy="31.2" r="1.4" fill="#d1f5b8" fill-opacity="0.6"/>
+  <circle cx="32" cy="13.3" r="4.0" fill="#468c36" stroke="#265921" stroke-width="1.35"/>
+  <circle cx="31.2" cy="12.5" r="1.4" fill="#d1f5b8" fill-opacity="0.6"/>
+  <circle cx="50.7" cy="32" r="4.0" fill="#468c36" stroke="#265921" stroke-width="1.35"/>
+  <circle cx="49.9" cy="31.2" r="1.4" fill="#d1f5b8" fill-opacity="0.6"/>
+  <path d="M 34.12 34.12 C 34 53.65 40.51 60.96 46.23 56.66 C 49.66 54.07 47.5 50.3 48.05 48.05 C 50.3 47.5 54.07 49.66 56.66 46.23 C 60.96 40.51 53.65 34 34.12 34.12 Z" fill="#96d975" fill-opacity="0.93" stroke="#265921" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 37.3 37.3 C 38.09 47.25 44.39 49.73 47.06 47.06 C 49.73 44.39 47.25 38.09 37.3 37.3 Z" fill="#d1f5b8" fill-opacity="0.52"/>
+  <path d="M 29.88 34.12 C 10.35 34 3.04 40.51 7.34 46.23 C 9.93 49.66 13.7 47.5 15.95 48.05 C 16.5 50.3 14.34 54.07 17.77 56.66 C 23.49 60.96 30 53.65 29.88 34.12 Z" fill="#96d975" fill-opacity="0.93" stroke="#265921" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 26.7 37.3 C 16.75 38.09 14.27 44.39 16.94 47.06 C 19.61 49.73 25.91 47.25 26.7 37.3 Z" fill="#d1f5b8" fill-opacity="0.52"/>
+  <path d="M 29.88 29.88 C 30 10.35 23.49 3.04 17.77 7.34 C 14.34 9.93 16.5 13.7 15.95 15.95 C 13.7 16.5 9.93 14.34 7.34 17.77 C 3.04 23.49 10.35 30 29.88 29.88 Z" fill="#96d975" fill-opacity="0.93" stroke="#265921" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 26.7 26.7 C 25.91 16.75 19.61 14.27 16.94 16.94 C 14.27 19.61 16.75 25.91 26.7 26.7 Z" fill="#d1f5b8" fill-opacity="0.52"/>
+  <path d="M 34.12 29.88 C 53.65 30 60.96 23.49 56.66 17.77 C 54.07 14.34 50.3 16.5 48.05 15.95 C 47.5 13.7 49.66 9.93 46.23 7.34 C 40.51 3.04 34 10.35 34.12 29.88 Z" fill="#96d975" fill-opacity="0.93" stroke="#265921" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 37.3 26.7 C 47.25 25.91 49.73 19.61 47.06 16.94 C 44.39 14.27 38.09 16.75 37.3 26.7 Z" fill="#d1f5b8" fill-opacity="0.52"/>
+  <circle cx="32" cy="32" r="5.8" fill="#468c36" stroke="#265921" stroke-width="1.35"/>
+  <circle cx="31.07" cy="31.07" r="3.6" fill="#d1f5b8" fill-opacity="0.72"/>
+  <circle cx="30.38" cy="30.38" r="1.51" fill="#d1f5b8"/>
+</svg>

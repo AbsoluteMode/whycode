@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 071 — Teal Inner-Tier Sakura Cross">
+  <path d="M 35 32 C 48.72 45.38 58.5 45.92 59.5 39.1 C 60.1 35 56.02 33.91 54.82 32 C 56.02 30.09 60.1 29 59.5 24.9 C 58.5 18.08 48.72 18.62 35 32 Z" fill="#6ec8e3" fill-opacity="0.93" stroke="#124f66" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 39.5 32 C 47.09 38.24 53.3 35.64 53.3 32 C 53.3 28.36 47.09 25.76 39.5 32 Z" fill="#bcebf7" fill-opacity="0.52"/>
+  <path d="M 32 35 C 18.62 48.72 18.08 58.5 24.9 59.5 C 29 60.1 30.09 56.02 32 54.82 C 33.91 56.02 35 60.1 39.1 59.5 C 45.92 58.5 45.38 48.72 32 35 Z" fill="#6ec8e3" fill-opacity="0.93" stroke="#124f66" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 39.5 C 25.76 47.09 28.36 53.3 32 53.3 C 35.64 53.3 38.24 47.09 32 39.5 Z" fill="#bcebf7" fill-opacity="0.52"/>
+  <path d="M 29 32 C 15.28 18.62 5.5 18.08 4.5 24.9 C 3.9 29 7.98 30.09 9.18 32 C 7.98 33.91 3.9 35 4.5 39.1 C 5.5 45.92 15.28 45.38 29 32 Z" fill="#6ec8e3" fill-opacity="0.93" stroke="#124f66" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 24.5 32 C 16.91 25.76 10.7 28.36 10.7 32 C 10.7 35.64 16.91 38.24 24.5 32 Z" fill="#bcebf7" fill-opacity="0.52"/>
+  <path d="M 32 29 C 45.38 15.28 45.92 5.5 39.1 4.5 C 35 3.9 33.91 7.98 32 9.18 C 30.09 7.98 29 3.9 24.9 4.5 C 18.08 5.5 18.62 15.28 32 29 Z" fill="#6ec8e3" fill-opacity="0.93" stroke="#124f66" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 24.5 C 38.24 16.91 35.64 10.7 32 10.7 C 28.36 10.7 25.76 16.91 32 24.5 Z" fill="#bcebf7" fill-opacity="0.52"/>
+  <path d="M 34.47 34.47 C 34.08 45.84 41.14 47.75 44.45 44.45 C 47.75 41.14 45.84 34.08 34.47 34.47 Z" fill="#3ca3c4" fill-opacity="0.92" stroke="#124f66" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 36.24 36.24 C 36.53 42.41 40.46 43.77 42.11 42.11 C 43.77 40.46 42.41 36.53 36.24 36.24 Z" fill="#bcebf7" fill-opacity="0.55"/>
+  <path d="M 29.53 34.47 C 18.16 34.08 16.25 41.14 19.55 44.45 C 22.86 47.75 29.92 45.84 29.53 34.47 Z" fill="#3ca3c4" fill-opacity="0.92" stroke="#124f66" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 27.76 36.24 C 21.59 36.53 20.23 40.46 21.89 42.11 C 23.54 43.77 27.47 42.41 27.76 36.24 Z" fill="#bcebf7" fill-opacity="0.55"/>
+  <path d="M 29.53 29.53 C 29.92 18.16 22.86 16.25 19.55 19.55 C 16.25 22.86 18.16 29.92 29.53 29.53 Z" fill="#3ca3c4" fill-opacity="0.92" stroke="#124f66" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 27.76 27.76 C 27.47 21.59 23.54 20.23 21.89 21.89 C 20.23 23.54 21.59 27.47 27.76 27.76 Z" fill="#bcebf7" fill-opacity="0.55"/>
+  <path d="M 34.47 29.53 C 45.84 29.92 47.75 22.86 44.45 19.55 C 41.14 16.25 34.08 18.16 34.47 29.53 Z" fill="#3ca3c4" fill-opacity="0.92" stroke="#124f66" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 36.24 27.76 C 42.41 27.47 43.77 23.54 42.11 21.89 C 40.46 20.23 36.53 21.59 36.24 27.76 Z" fill="#bcebf7" fill-opacity="0.55"/>
+  <circle cx="32" cy="32" r="5.6" fill="#217a99" stroke="#124f66" stroke-width="1.35"/>
+  <circle cx="31.1" cy="31.1" r="3.47" fill="#bcebf7" fill-opacity="0.72"/>
+  <circle cx="30.43" cy="30.43" r="1.46" fill="#bcebf7"/>
+</svg>

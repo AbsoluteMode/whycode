@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 003 — Leaf Twin-Wing Sprout">
+  <path d="M 32 42 C 18 40 8 45 10 53 C 14 58 25 55 32 48 Z" fill="#468c36" stroke="#265921" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M 32 42 C 46 40 56 45 54 53 C 50 58 39 55 32 48 Z" fill="#468c36" stroke="#265921" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M 32 39 C 26 22 14 10 6 15 C 2 24 11 41 32 44 Z" fill="#96d975" fill-opacity="0.92" stroke="#265921" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 32 37 C 24 25 16 16 10 19 C 9 25 16 35 32 39 Z" fill="#d1f5b8" fill-opacity="0.48"/>
+  <path d="M 32 39 C 38 22 50 10 58 15 C 62 24 53 41 32 44 Z" fill="#96d975" fill-opacity="0.92" stroke="#265921" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 32 37 C 40 25 48 16 54 19 C 55 25 48 35 32 39 Z" fill="#d1f5b8" fill-opacity="0.48"/>
+  <path d="M 32 38 C 41.5 25.4 36 10 32 10 C 28 10 22.5 25.4 32 38 Z" fill="#6bb84f" stroke="#265921" stroke-width="1.5"/>
+  <path d="M 32 32 C 37.2 23.9 34.2 14 32 14 C 29.8 14 26.8 23.9 32 32 Z" fill="#d1f5b8" fill-opacity="0.65"/>
+  <circle cx="32" cy="41" r="4.6" fill="#468c36" stroke="#265921" stroke-width="1.35"/>
+  <circle cx="31.26" cy="40.26" r="2.85" fill="#d1f5b8" fill-opacity="0.72"/>
+  <circle cx="30.71" cy="39.71" r="1.2" fill="#d1f5b8"/>
+</svg>

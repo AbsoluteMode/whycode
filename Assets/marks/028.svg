@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 028 — Leaf Quad-Vortex Camellia">
+  <path d="M 32 28.8 C 46.5 18.8 50.91 7.86 42.5 5 C 32.64 6.9 23.59 20.47 32 28.8 Z" fill="#6bb84f" fill-opacity="0.92" stroke="#265921" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 24.8 C 39.54 18.5 43.93 11.6 39.56 9.8 C 34.43 11 27.63 19.55 32 24.8 Z" fill="#d1f5b8" fill-opacity="0.50"/>
+  <path d="M 35.2 32 C 45.2 46.5 56.14 50.91 59 42.5 C 57.1 32.64 43.53 23.59 35.2 32 Z" fill="#96d975" fill-opacity="0.92" stroke="#265921" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 39.2 32 C 45.5 39.54 52.4 43.93 54.2 39.56 C 53 34.43 44.45 27.63 39.2 32 Z" fill="#d1f5b8" fill-opacity="0.50"/>
+  <path d="M 32 35.2 C 17.5 45.2 13.09 56.14 21.5 59 C 31.36 57.1 40.41 43.53 32 35.2 Z" fill="#6bb84f" fill-opacity="0.92" stroke="#265921" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 39.2 C 24.46 45.5 20.07 52.4 24.44 54.2 C 29.57 53 36.37 44.45 32 39.2 Z" fill="#d1f5b8" fill-opacity="0.50"/>
+  <path d="M 28.8 32 C 18.8 17.5 7.86 13.09 5 21.5 C 6.9 31.36 20.47 40.41 28.8 32 Z" fill="#96d975" fill-opacity="0.92" stroke="#265921" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 24.8 32 C 18.5 24.46 11.6 20.07 9.8 24.44 C 11 29.57 19.55 36.37 24.8 32 Z" fill="#d1f5b8" fill-opacity="0.50"/>
+  <circle cx="32" cy="32" r="6" fill="#468c36" stroke="#265921" stroke-width="1.35"/>
+  <circle cx="31.04" cy="31.04" r="3.72" fill="#d1f5b8" fill-opacity="0.72"/>
+  <circle cx="30.32" cy="30.32" r="1.56" fill="#d1f5b8"/>
+</svg>

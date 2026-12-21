@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 055 — Gold Crowned 5-Blade Vortex">
+  <path d="M 29.65 35.24 C 18.87 37.9 17.94 45.82 20.57 47.73 C 23.2 49.64 30.44 46.31 29.65 35.24 Z" fill="#b89018" stroke="#73580a" stroke-width="1.35"/>
+  <path d="M 28.2 30.76 C 22.33 21.34 14.52 22.9 13.51 25.99 C 12.51 29.08 17.91 34.94 28.2 30.76 Z" fill="#b89018" stroke="#73580a" stroke-width="1.35"/>
+  <path d="M 32 28 C 39.15 19.51 35.25 12.56 32 12.56 C 28.75 12.56 24.85 19.51 32 28 Z" fill="#b89018" stroke="#73580a" stroke-width="1.35"/>
+  <path d="M 35.8 30.76 C 46.09 34.94 51.49 29.08 50.49 25.99 C 49.48 22.9 41.67 21.34 35.8 30.76 Z" fill="#b89018" stroke="#73580a" stroke-width="1.35"/>
+  <path d="M 34.35 35.24 C 33.56 46.31 40.8 49.64 43.43 47.73 C 46.06 45.82 45.13 37.9 34.35 35.24 Z" fill="#b89018" stroke="#73580a" stroke-width="1.35"/>
+  <path d="M 32 35.2 C 19 45.2 15.26 56.14 22.8 59 C 31.64 57.1 39.54 43.53 32 35.2 Z" fill="#deb42f" fill-opacity="0.92" stroke="#73580a" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 39.2 C 25.24 45.5 21.46 52.4 25.38 54.2 C 29.97 53 35.92 44.45 32 39.2 Z" fill="#ffefb0" fill-opacity="0.50"/>
+  <path d="M 28.96 32.99 C 15.43 23.71 3.86 23.54 3.48 31.59 C 8.02 39.41 23.36 42.73 28.96 32.99 Z" fill="#f2d35e" fill-opacity="0.92" stroke="#73580a" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 25.15 34.22 C 17.07 29.74 9.34 28.28 8.84 32.56 C 11.4 36.56 21.37 39.58 25.15 34.22 Z" fill="#ffefb0" fill-opacity="0.50"/>
+  <path d="M 30.12 29.41 C 34.76 13.68 31.35 2.63 23.57 4.75 C 17.54 11.49 19.12 27.1 30.12 29.41 Z" fill="#deb42f" fill-opacity="0.92" stroke="#73580a" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 27.77 26.18 C 29.53 17.1 28.54 9.3 24.31 10.15 C 21.3 13.82 21.51 24.23 27.77 26.18 Z" fill="#ffefb0" fill-opacity="0.50"/>
+  <path d="M 33.88 29.41 C 50.27 28.97 59.73 22.31 55.31 15.56 C 47.04 11.91 32.68 18.24 33.88 29.41 Z" fill="#f2d35e" fill-opacity="0.92" stroke="#73580a" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 36.23 26.18 C 45.4 25.05 52.52 21.69 50.41 17.93 C 45.98 16.2 36.15 19.62 36.23 26.18 Z" fill="#ffefb0" fill-opacity="0.50"/>
+  <path d="M 35.04 32.99 C 40.53 48.44 49.79 55.38 54.84 49.09 C 55.76 40.1 45.3 28.39 35.04 32.99 Z" fill="#deb42f" fill-opacity="0.92" stroke="#73580a" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 38.85 34.22 C 42.75 42.6 48.14 48.33 51.07 45.16 C 51.35 40.42 45.05 32.12 38.85 34.22 Z" fill="#ffefb0" fill-opacity="0.50"/>
+  <circle cx="32" cy="32" r="9.47" fill="#b89018" stroke="#73580a" stroke-width="1.35"/>
+  <circle cx="32" cy="32" r="6.4" fill="#deb42f" stroke="#73580a" stroke-width="1.2"/>
+  <circle cx="30.98" cy="30.98" r="3.97" fill="#ffefb0" fill-opacity="0.74"/>
+  <circle cx="30.21" cy="30.21" r="1.66" fill="#ffefb0"/>
+</svg>

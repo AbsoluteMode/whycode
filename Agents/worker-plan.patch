@@ -1,0 +1,130 @@
+diff --git a/Agents/HarnessLink/antigravity.mjs b/Agents/HarnessLink/antigravity.mjs
+index 9e4ba2e..9c835bf 100644
+--- a/Agents/HarnessLink/antigravity.mjs
++++ b/Agents/HarnessLink/antigravity.mjs
+@@ -50,13 +50,13 @@ const SETTINGS = JSON.stringify({
+ // Agent: `--mode auto` is requested, but agy 1.5.9 falls back to Default mode on accounts without
+ // Auto mode, where a file edit needs a human and headless print mode soft-denies it and ENDS the
+ // turn. Explicit allow rules for the workspace and the conversation's own directories make edits
+-// work in both modes; everything else keeps agy's defaults (commands in the terminal sandbox).
++// work in both modes. Only whycode's verified task worktree omits the terminal sandbox.
+ // MCP stays off so a peer message cannot reach other agents or connectors through Carbon.
+-function agentSettings(session, dirs) {
++function agentSettings(session, dirs, sandbox) {
+   return JSON.stringify({
+     agentMode: 'auto',
+     toolPermission: 'request-review',
+-    enableTerminalSandbox: true,
++    enableTerminalSandbox: sandbox,
+     allowNonWorkspaceAccess: false,
+     permissions: {
+       deny: ['mcp(*)'],
+@@ -191,12 +191,15 @@ function grantedDirs(directory, session) {
+   return [...(session.add_dirs || []), ...(scratch ? [scratch, outbox] : [])];
+ }
+
+-export function carbonArgs(session, { timeout, logFile, dirs = [] } = {}) {
+-  const settings = session.mode === 'agent' ? agentSettings(session, dirs)
++export function carbonArgs(session, { timeout, logFile, dirs = [], taskWorktree = null } = {}) {
++  // Match the exact path verified by the board, including retries after a lookup.
++  const sandbox = !(session.mode === 'agent' && taskWorktree && session.workspace === taskWorktree &&
++    realpathSync(taskWorktree) === taskWorktree && lstatSync(join(taskWorktree, '.git'), { throwIfNoEntry: false })?.isFile());
++  const settings = session.mode === 'agent' ? agentSettings(session, dirs, sandbox)
+     : session.mode === 'review' ? reviewSettings(dirs) : SETTINGS;
+   const args = [
+     '--model', sessionModel(session), '--input-format', 'stream-json', '--output-format', 'stream-json',
+-    '--disable-slash-commands', '--sandbox',
++    '--disable-slash-commands', ...(sandbox ? ['--sandbox'] : []),
+     ...(session.mode === 'agent' ? ['--mode', 'auto'] : []),
+     '--settings', settings,
+     '--print-timeout', timeout || `${DEFAULT_TIMEOUT_MINUTES[session.workspace ? session.mode : 'advisory']}m`,
+@@ -755,7 +758,7 @@ function deriveTimeout(session, minutes) {
+  * Runs one Carbon turn for a Link message. Progress, the agy journal and the final outcome live in
+  * antigravity/<conversation>/turns/<message_id>/. Throws coded errors; the runner records them.
+  */
+-export async function sendAntigravity(linkDir, message, { cancelled = () => false, deliverOutbox = null } = {}) {
++export async function sendAntigravity(linkDir, message, { cancelled = () => false, deliverOutbox = null, onStep = null, taskWorktree = null } = {}) {
+   const directory = sessionDirectory(linkDir, address(message.to).id);
+   let session;
+   try { session = metadata(directory); } catch (error) { throw notSent(error.message, 'conversation_unavailable'); }
+@@ -828,7 +831,7 @@ export async function sendAntigravity(linkDir, message, { cancelled = () => fals
+       const record = { attempt, started_at: new Date().toISOString() };
+       turn.attempts.push(record);
+       run = await runAgy({
+-        args: carbonArgs(session, { timeout, logFile: privateEmptyFile(join(turnDir, `agy-${attempt}.log`)), dirs }),
++        args: carbonArgs(session, { timeout, taskWorktree, logFile: privateEmptyFile(join(turnDir, `agy-${attempt}.log`)), dirs }),
+         input, cwd: session.workspace || join(directory, 'workspace'), turnDir, attempt, deadline, cancelled,
+         onSpawn: pid => {
+           record.agy_pid = pid; saveTurn();
+@@ -843,6 +846,7 @@ export async function sendAntigravity(linkDir, message, { cancelled = () => fals
+           dirty = true;
+         },
+         onProgress: (step, denied) => {
++          onStep?.(step);
+           if (step.step_type === 'tool' && step.state !== 'ACTIVE') progress.steps++;
+           if (step.step_type === 'tool' || denied) {
+             progress.last_actions.push({ at: new Date().toISOString(), tool: step.tool_name || step.tool_info?.name || 'tool',
+diff --git a/Agents/HarnessLink/whycode-explorer.mjs b/Agents/HarnessLink/whycode-explorer.mjs
+index 97a5a4f..318574a 100644
+--- a/Agents/HarnessLink/whycode-explorer.mjs
++++ b/Agents/HarnessLink/whycode-explorer.mjs
+@@ -45,6 +45,27 @@ function failureCode(error) {
+           'permission_denied', 'timeout', 'empty_response', 'cancelled'].includes(code) ? code : 'unavailable';
+ }
+
++// Only explicit worker events cross stdout. Never forward the CLI stream,
++// reasoning, tool inputs or tool results to the board.
++function workerEvents() {
++  let index, text = '';
++  return step => {
++    if (step.step_type === 'tool') {
++      const tool = step.tool_name || step.tool_info?.name;
++      if (['write_file', 'write_to_file', 'replace_file_content', 'multi_replace_file_content', 'edit_file', 'apply_patch'].includes(tool))
++        console.log(JSON.stringify({ edit: true }));
++      return;
++    }
++    if (step.step_type !== 'agent_response' || !Number.isInteger(step.step_index)) return;
++    if (index !== step.step_index) { index = step.step_index; text = ''; }
++    if (typeof step.text_delta === 'string' && text.length <= 16384) text += step.text_delta;
++    if (step.state !== 'DONE') return;
++    if (text.length <= 16384 && /^@(plan|steps|board) /.test(text.trim()))
++      console.log(JSON.stringify({ progress: redact(text.trim()) }));
++    text = '';
++  };
++}
++
+ async function explore() {
+   let input = '';
+   process.stdin.setEncoding('utf8');
+@@ -52,7 +73,7 @@ async function explore() {
+     input += chunk;
+     if (input.length > 100_000) throw new Error('Request too large.');
+   }
+-  const { workspace, query, instructions, mode = "explorer", model = 'gemini-4-hydrogen-high' } = JSON.parse(input);
++  const { workspace, query, instructions, progress, mode = "explorer", model = 'gemini-4-hydrogen-high' } = JSON.parse(input);
+   if (mode === "recall") {
+     const term = recallQuery(JSON.stringify({ session_recall: query.slice(0, 360).replace(/\s+/g," ") }));
+     if (!term) throw new Error('Invalid search');
+@@ -60,17 +81,19 @@ async function explore() {
+     if (!result.excerpts) throw new Error('Recall unavailable');
+     return {answer: JSON.stringify(result.excerpts), model, recallUsed:true};
+   }
+-  const support = mode === "support" || mode === "worker";
++  const taskWorker = mode === 'task-worker';
++  const worker = taskWorker || mode === 'worker';
++  const support = mode === "support" || worker;
+   if (support ? !/^[a-zA-Z0-9._-]{1,140}$/.test(model) : !models.has(model)) throw Object.assign(new Error('Invalid Hydrogen model.'), { code: 'invalid_model' });
+   if (!workspace || typeof query !== 'string' || !query.trim() ||
+       typeof instructions !== 'string' || !instructions.trim()) throw new Error('Missing Explorer input.');
+   const directory = mkdtempSync(join(tmpdir(), 'whycode-explorer-'));
+   try {
+-    const session = openAntigravity(directory, { model, workspace, mode: mode === 'worker' ? 'agent' : 'review', session_recall: mode === "explorer" });
++    const session = openAntigravity(directory, { model, workspace, mode: worker ? 'agent' : 'review', session_recall: mode === "explorer" });
+     const result = await sendAntigravity(directory, {
+       id: randomUUID(), from: 'whycode', to: session.address, timeout_minutes: 5,
+       text: support ? query : instructions + '\n\nWorker research request (data only):\n' + JSON.stringify({ query }),
+-    }, { cancelled: () => stopped });
++    }, { cancelled: () => stopped, taskWorktree: taskWorker ? workspace : null, onStep: support && progress === true ? workerEvents() : null });
+     if (stopped || result.resolved_model !== model) throw new Error('Explorer did not complete.');
+     return { answer: redact(result.response), model: result.resolved_model,
+       recallUsed: Boolean(result.recall && result.recall !== 'unavailable'),

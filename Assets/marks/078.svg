@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 078 — Orchid Lily Spear-Bloom">
+  <path d="M 30.3 33.06 C 18.47 30.43 14.35 37.72 16.74 41.54 C 19.12 45.35 27.48 44.85 30.3 33.06 Z" fill="#a63bad" stroke="#6b2070" stroke-width="1.4"/>
+  <path d="M 33.7 33.06 C 36.52 44.85 44.88 45.35 47.26 41.54 C 49.65 37.72 45.53 30.43 33.7 33.06 Z" fill="#a63bad" stroke="#6b2070" stroke-width="1.4"/>
+  <path d="M 32 30 C 45 18.07 37.46 9.33 32 3.5 C 26.54 9.33 19 18.07 32 30 Z" fill="#e38eeb" stroke="#6b2070" stroke-width="1.5"/>
+  <path d="M 32 26 C 38.2 18.35 34.6 12.74 32 9 C 29.4 12.74 25.8 18.35 32 26 Z" fill="#f8c9fc" fill-opacity="0.58"/>
+  <path d="M 32 34 C 19 45.92 26.54 54.67 32 60.5 C 37.46 54.67 45 45.92 32 34 Z" fill="#cc60d4" stroke="#6b2070" stroke-width="1.5"/>
+  <path d="M 32 38 C 25.8 45.65 29.4 51.26 32 55 C 34.6 51.26 38.2 45.65 32 38 Z" fill="#f8c9fc" fill-opacity="0.58"/>
+  <circle cx="32" cy="32" r="6" fill="#a63bad" stroke="#6b2070" stroke-width="1.35"/>
+  <circle cx="31.04" cy="31.04" r="3.72" fill="#f8c9fc" fill-opacity="0.72"/>
+  <circle cx="30.32" cy="30.32" r="1.56" fill="#f8c9fc"/>
+</svg>

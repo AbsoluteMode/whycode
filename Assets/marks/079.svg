@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 079 — Coral Flared Twin-Trumpet">
+  <path d="M 32 29 C 38.5 23.6 34.73 19.64 32 17 C 29.27 19.64 25.5 23.6 32 29 Z" fill="#c94638" stroke="#862920" stroke-width="1.35"/>
+  <path d="M 32 35 C 25.5 40.4 29.27 44.36 32 47 C 34.73 44.36 38.5 40.4 32 35 Z" fill="#c94638" stroke="#862920" stroke-width="1.35"/>
+  <path d="M 34 32 C 43.88 37.5 56.88 50 60 32 C 56.88 14 43.88 26.5 34 32 Z" fill="#f79786" stroke="#862920" stroke-width="1.5"/>
+  <path d="M 39 32 C 45.08 35 53.08 41.2 55 32 C 53.08 22.8 45.08 29 39 32 Z" fill="#ffd0c7" fill-opacity="0.55"/>
+  <path d="M 30 32 C 20.12 26.5 7.12 14 4 32 C 7.12 50 20.12 37.5 30 32 Z" fill="#f79786" stroke="#862920" stroke-width="1.5"/>
+  <path d="M 25 32 C 18.92 29 10.92 22.8 9 32 C 10.92 41.2 18.92 35 25 32 Z" fill="#ffd0c7" fill-opacity="0.55"/>
+  <circle cx="32" cy="32" r="7.54" fill="#c94638" stroke="#862920" stroke-width="1.35"/>
+  <circle cx="32" cy="32" r="4.18" fill="#ffd0c7" stroke="#862920" stroke-width="1.1"/>
+</svg>

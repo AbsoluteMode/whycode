@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 001 — Coral Tri-Lotus Bloom">
+  <path d="M 35.46 30 C 47.33 33.54 52.44 25.4 50.19 21.5 C 47.94 17.6 38.33 17.96 35.46 30 Z" fill="#c94638" stroke="#862920" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M 32 36 C 23 44.5 27.5 53 32 53 C 36.5 53 41 44.5 32 36 Z" fill="#c94638" stroke="#862920" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M 28.54 30 C 25.67 17.96 16.06 17.6 13.81 21.5 C 11.56 25.4 16.67 33.54 28.54 30 Z" fill="#c94638" stroke="#862920" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M 32 29 C 48 14.79 42.5 4.5 32 4.5 C 21.5 4.5 16 14.79 32 29 Z" fill="#f79786" fill-opacity="0.93" stroke="#862920" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 32 25 C 40.5 16.2 36.5 9 32 9 C 27.5 9 23.5 16.2 32 25 Z" fill="#ffd0c7" fill-opacity="0.52"/>
+  <path d="M 34.6 33.5 C 38.9 54.46 50.57 54.84 55.82 45.75 C 61.07 36.66 54.9 26.75 34.6 33.5 Z" fill="#f79786" fill-opacity="0.93" stroke="#862920" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 38.06 35.5 C 41.43 47.26 49.67 47.4 51.92 43.5 C 54.17 39.6 49.93 32.54 38.06 35.5 Z" fill="#ffd0c7" fill-opacity="0.52"/>
+  <path d="M 29.4 33.5 C 9.1 26.75 2.93 36.66 8.18 45.75 C 13.43 54.84 25.1 54.46 29.4 33.5 Z" fill="#f79786" fill-opacity="0.93" stroke="#862920" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 25.94 35.5 C 14.07 32.54 9.83 39.6 12.08 43.5 C 14.33 47.4 22.57 47.26 25.94 35.5 Z" fill="#ffd0c7" fill-opacity="0.52"/>
+  <circle cx="32" cy="32" r="6.2" fill="#c94638" stroke="#862920" stroke-width="1.35"/>
+  <circle cx="31.01" cy="31.01" r="3.84" fill="#ffd0c7" fill-opacity="0.72"/>
+  <circle cx="30.26" cy="30.26" r="1.61" fill="#ffd0c7"/>
+</svg>

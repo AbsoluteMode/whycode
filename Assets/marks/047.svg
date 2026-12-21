@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 047 — Coral Reverse Tri-Swirl">
+  <path d="M 32 35.2 C 14.8 44.57 31.22 54.82 41.2 57.5 C 52.9 55.72 41.98 43 32 35.2 Z" fill="#f79786" fill-opacity="0.92" stroke="#862920" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 39.2 C 23.06 44.87 33.44 51.08 38.62 52.7 C 44.71 51.62 37.19 43.92 32 39.2 Z" fill="#ffd0c7" fill-opacity="0.50"/>
+  <circle cx="37.7" cy="49.34" r="2.0" fill="#ffd0c7" fill-opacity="0.78"/>
+  <path d="M 29.23 30.4 C 29.72 10.82 12.62 19.92 5.32 27.22 C 1.01 38.24 17.48 35.14 29.23 30.4 Z" fill="#f79786" fill-opacity="0.92" stroke="#862920" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 25.76 28.4 C 25.33 17.82 14.76 23.7 10.76 27.39 C 8.66 33.19 19.08 30.53 25.76 28.4 Z" fill="#ffd0c7" fill-opacity="0.50"/>
+  <circle cx="14.13" cy="28.27" r="2.0" fill="#ffd0c7" fill-opacity="0.78"/>
+  <path d="M 34.77 30.4 C 51.48 40.61 52.15 21.26 49.48 11.28 C 42.09 2.05 36.54 17.86 34.77 30.4 Z" fill="#f79786" fill-opacity="0.92" stroke="#862920" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 38.24 28.4 C 47.62 33.31 47.81 21.22 46.61 15.91 C 42.64 11.19 39.73 21.54 38.24 28.4 Z" fill="#ffd0c7" fill-opacity="0.50"/>
+  <circle cx="44.16" cy="18.39" r="2.0" fill="#ffd0c7" fill-opacity="0.78"/>
+  <circle cx="32" cy="32" r="6" fill="#c94638" stroke="#862920" stroke-width="1.35"/>
+  <circle cx="31.04" cy="31.04" r="3.72" fill="#ffd0c7" fill-opacity="0.72"/>
+  <circle cx="30.32" cy="30.32" r="1.56" fill="#ffd0c7"/>
+</svg>

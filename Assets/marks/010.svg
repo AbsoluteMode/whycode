@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 010 — Mint Sakura Five-Bloom">
+  <path d="M 32 29 C 44.55 15.28 45.07 5.5 38.66 4.5 C 34.82 3.9 33.79 7.69 32 8.89 C 30.21 7.69 29.18 3.9 25.34 4.5 C 18.93 5.5 19.45 15.28 32 29 Z" fill="#72debf" fill-opacity="0.93" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 24.5 C 37.86 16.91 35.42 10.7 32 10.7 C 28.58 10.7 26.14 16.91 32 24.5 Z" fill="#bff5e4" fill-opacity="0.52"/>
+  <path d="M 34.85 31.07 C 51.78 38.77 61.24 36.24 60.21 29.84 C 59.6 26 55.67 26.19 53.98 24.86 C 54.56 22.78 57.85 20.64 56.1 17.17 C 53.17 11.38 44.02 14.89 34.85 31.07 Z" fill="#72debf" fill-opacity="0.93" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 39.13 29.68 C 48.16 32.91 53.31 28.67 52.26 25.42 C 51.2 22.17 44.54 21.77 39.13 29.68 Z" fill="#bff5e4" fill-opacity="0.52"/>
+  <path d="M 33.76 34.43 C 31.67 52.91 37.01 61.12 42.78 58.16 C 46.24 56.39 44.84 52.72 45.58 50.69 C 47.74 50.61 50.8 53.08 53.55 50.33 C 58.15 45.76 51.98 38.15 33.76 34.43 Z" fill="#72debf" fill-opacity="0.93" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 36.41 38.07 C 36.13 47.65 41.76 51.24 44.52 49.23 C 47.28 47.22 45.61 40.77 36.41 38.07 Z" fill="#bff5e4" fill-opacity="0.52"/>
+  <path d="M 30.24 34.43 C 12.02 38.15 5.85 45.76 10.45 50.33 C 13.2 53.08 16.26 50.61 18.42 50.69 C 19.16 52.72 17.76 56.39 21.22 58.16 C 26.99 61.12 32.33 52.91 30.24 34.43 Z" fill="#72debf" fill-opacity="0.93" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 27.59 38.07 C 18.39 40.77 16.72 47.22 19.48 49.23 C 22.24 51.24 27.87 47.65 27.59 38.07 Z" fill="#bff5e4" fill-opacity="0.52"/>
+  <path d="M 29.15 31.07 C 19.98 14.89 10.83 11.38 7.9 17.17 C 6.15 20.64 9.44 22.78 10.02 24.86 C 8.33 26.19 4.4 26 3.79 29.84 C 2.76 36.24 12.22 38.77 29.15 31.07 Z" fill="#72debf" fill-opacity="0.93" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 24.87 29.68 C 19.46 21.77 12.8 22.17 11.74 25.42 C 10.69 28.67 15.84 32.91 24.87 29.68 Z" fill="#bff5e4" fill-opacity="0.52"/>
+  <circle cx="32" cy="32" r="6" fill="#249477" stroke="#135e4b" stroke-width="1.35"/>
+  <circle cx="31.04" cy="31.04" r="3.72" fill="#bff5e4" fill-opacity="0.72"/>
+  <circle cx="30.32" cy="30.32" r="1.56" fill="#bff5e4"/>
+</svg>

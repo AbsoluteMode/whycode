@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 066 — Orchid Ruffled Double-Bow">
+  <path d="M 34 32 C 47.52 50.38 55.8 50.38 57.4 43.9 C 61 39.88 60.5 37.25 60 32 C 60.5 26.75 61 24.12 57.4 20.1 C 55.8 13.62 47.52 13.62 34 32 Z" fill="#cc60d4" stroke="#6b2070" stroke-width="1.5"/>
+  <path d="M 36 32 C 46.2 42.5 53 39 53 32 C 53 25 46.2 21.5 36 32 Z" fill="#e38eeb" stroke="#6b2070" stroke-width="1.2"/>
+  <path d="M 39 32 C 45 37.2 49 35.2 49 32 C 49 28.8 45 26.8 39 32 Z" fill="#f8c9fc" fill-opacity="0.6"/>
+  <path d="M 30 32 C 16.48 13.63 8.2 13.63 6.6 20.1 C 3 24.13 3.5 26.75 4 32 C 3.5 37.25 3 39.88 6.6 43.9 C 8.2 50.38 16.48 50.38 30 32 Z" fill="#cc60d4" stroke="#6b2070" stroke-width="1.5"/>
+  <path d="M 28 32 C 17.8 21.5 11 25 11 32 C 11 39 17.8 42.5 28 32 Z" fill="#e38eeb" stroke="#6b2070" stroke-width="1.2"/>
+  <path d="M 25 32 C 19 26.8 15 28.8 15 32 C 15 35.2 19 37.2 25 32 Z" fill="#f8c9fc" fill-opacity="0.6"/>
+  <ellipse cx="32" cy="32" rx="4.68" ry="7.47" fill="#cc60d4" stroke="#6b2070" stroke-width="1.35"/>
+  <ellipse cx="31.09" cy="30.57" rx="2.34" ry="4.03" fill="#f8c9fc" fill-opacity="0.82"/>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 065 — Lime Sakura Three-Fan">
+  <path d="M 29.92 45.84 C 26.28 24.44 17.55 14.69 12.36 18.31 C 9.25 20.48 10.89 23.62 10.47 25.7 C 8.37 26.05 5.29 24.3 3.01 27.34 C -0.79 32.4 8.66 41.46 29.92 45.84 Z" fill="#9bc740" stroke="#435e12" stroke-width="1.45"/>
+  <path d="M 34.08 45.84 C 55.34 41.46 64.79 32.4 60.99 27.34 C 58.71 24.3 55.63 26.05 53.53 25.7 C 53.11 23.62 54.75 20.48 51.64 18.31 C 46.45 14.69 37.72 24.44 34.08 45.84 Z" fill="#9bc740" stroke="#435e12" stroke-width="1.45"/>
+  <path d="M 32 46 C 46.21 24.72 46.79 9 39.54 8 C 35.19 7.4 34.03 11.3 32 12.5 C 29.97 11.3 28.81 7.4 24.46 8 C 17.21 9 17.79 24.72 32 46 Z" fill="#c0e66e" fill-opacity="0.94" stroke="#435e12" stroke-width="1.5"/>
+  <path d="M 32 40 C 39 25.5 35.8 15 32 15 C 28.2 15 25 25.5 32 40 Z" fill="#e5fab5" fill-opacity="0.52"/>
+  <circle cx="32" cy="47" r="6.4" fill="#729e24" stroke="#435e12" stroke-width="1.35"/>
+  <circle cx="30.98" cy="45.98" r="3.97" fill="#e5fab5" fill-opacity="0.72"/>
+  <circle cx="30.21" cy="45.21" r="1.66" fill="#e5fab5"/>
+</svg>

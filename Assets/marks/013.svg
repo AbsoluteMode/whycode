@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 013 — Violet Imperial Tulip Cup">
+  <path d="M 30.32 47.51 C 29.52 20.39 17.51 11.53 9.63 16.84 C 1.76 22.15 5.47 36.6 30.32 47.51 Z" fill="#9b67d9" stroke="#4a2575" stroke-width="1.5"/>
+  <path d="M 27.53 43.37 C 24.48 25.98 16.3 19.58 12.99 21.81 C 9.67 24.05 12.54 34.03 27.53 43.37 Z" fill="#e2ccff" fill-opacity="0.45"/>
+  <path d="M 33.68 47.51 C 58.53 36.6 62.24 22.15 54.37 16.84 C 46.49 11.53 34.48 20.39 33.68 47.51 Z" fill="#9b67d9" stroke="#4a2575" stroke-width="1.5"/>
+  <path d="M 36.47 43.37 C 51.46 34.03 54.33 24.05 51.01 21.81 C 47.7 19.58 39.52 25.98 36.47 43.37 Z" fill="#e2ccff" fill-opacity="0.45"/>
+  <path d="M 32 48 C 46 26.68 38.2 7 32 7 C 25.8 7 18 26.68 32 48 Z" fill="#bc90f0" fill-opacity="0.95" stroke="#4a2575" stroke-width="1.5"/>
+  <path d="M 32 42 C 39.2 26.92 34.8 13 32 13 C 29.2 13 24.8 26.92 32 42 Z" fill="#e2ccff" fill-opacity="0.62"/>
+  <ellipse cx="32" cy="48" rx="7.55" ry="4.61" fill="#9b67d9" stroke="#4a2575" stroke-width="1.35"/>
+  <ellipse cx="30.59" cy="47.1" rx="3.97" ry="2.3" fill="#e2ccff" fill-opacity="0.82"/>
+</svg>

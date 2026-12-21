@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 051 — Cobalt Double-Tier Tri-Camellia">
+  <path d="M 32 29 C 47.5 14.79 42.54 4.5 32 4.5 C 21.46 4.5 16.5 14.79 32 29 Z" fill="#8fa6f7" fill-opacity="0.93" stroke="#27357d" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 25 C 40.37 15.87 36.65 8.7 32 8.7 C 27.35 8.7 23.63 15.87 32 25 Z" fill="#ccd7ff" fill-opacity="0.52"/>
+  <path d="M 34.6 33.5 C 39.15 54.03 50.55 54.88 55.82 45.75 C 61.09 36.62 54.65 27.18 34.6 33.5 Z" fill="#8fa6f7" fill-opacity="0.93" stroke="#27357d" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 38.06 35.5 C 41.78 47.31 49.85 47.68 52.18 43.65 C 54.5 39.62 50.15 32.82 38.06 35.5 Z" fill="#ccd7ff" fill-opacity="0.52"/>
+  <path d="M 29.4 33.5 C 9.35 27.18 2.91 36.62 8.18 45.75 C 13.45 54.88 24.85 54.03 29.4 33.5 Z" fill="#8fa6f7" fill-opacity="0.93" stroke="#27357d" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 25.94 35.5 C 13.85 32.82 9.5 39.62 11.82 43.65 C 14.15 47.68 22.22 47.31 25.94 35.5 Z" fill="#ccd7ff" fill-opacity="0.52"/>
+  <path d="M 35.03 30.25 C 46.71 34.96 50.03 28.03 47.24 23.2 C 44.45 18.37 36.79 17.78 35.03 30.25 Z" fill="#647de3" fill-opacity="0.92" stroke="#27357d" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 37.2 29 C 43.63 31.01 45.78 27.27 44.38 24.85 C 42.99 22.43 38.67 22.42 37.2 29 Z" fill="#ccd7ff" fill-opacity="0.55"/>
+  <path d="M 32 35.5 C 22.08 43.26 26.42 49.6 32 49.6 C 37.58 49.6 41.92 43.26 32 35.5 Z" fill="#647de3" fill-opacity="0.92" stroke="#27357d" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 32 38 C 27.04 42.56 29.21 46.3 32 46.3 C 34.79 46.3 36.96 42.56 32 38 Z" fill="#ccd7ff" fill-opacity="0.55"/>
+  <path d="M 28.97 30.25 C 27.21 17.78 19.55 18.37 16.76 23.2 C 13.97 28.03 17.29 34.96 28.97 30.25 Z" fill="#647de3" fill-opacity="0.92" stroke="#27357d" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 26.8 29 C 25.33 22.42 21.01 22.43 19.62 24.85 C 18.22 27.27 20.37 31.01 26.8 29 Z" fill="#ccd7ff" fill-opacity="0.55"/>
+  <circle cx="32" cy="32" r="5.6" fill="#4459bd" stroke="#27357d" stroke-width="1.35"/>
+  <circle cx="31.1" cy="31.1" r="3.47" fill="#ccd7ff" fill-opacity="0.72"/>
+  <circle cx="30.43" cy="30.43" r="1.46" fill="#ccd7ff"/>
+</svg>

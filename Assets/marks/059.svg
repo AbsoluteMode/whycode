@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 059 — Amber Lotus Pointed Chalice">
+  <path d="M 30.17 45.19 C 22.64 31.43 13.27 33.29 6.42 34.61 C 10.02 40.58 14.91 48.79 30.17 45.19 Z" fill="#c97a1c" stroke="#854a0e" stroke-width="1.4"/>
+  <path d="M 33.83 45.19 C 49.09 48.79 53.98 40.58 57.58 34.61 C 50.73 33.29 41.36 31.43 33.83 45.19 Z" fill="#c97a1c" stroke="#854a0e" stroke-width="1.4"/>
+  <path d="M 30.88 44.34 C 31.93 25.33 20.49 20.3 12.43 16.98 C 12.48 25.7 12.86 38.19 30.88 44.34 Z" fill="#eb9e34" stroke="#854a0e" stroke-width="1.45"/>
+  <path d="M 28.09 40.2 C 26.48 28.52 19.86 24.1 15.22 21.13 C 16.24 26.55 17.86 34.33 28.09 40.2 Z" fill="#ffe5ad" fill-opacity="0.48"/>
+  <path d="M 33.12 44.34 C 51.14 38.19 51.52 25.7 51.57 16.98 C 43.51 20.3 32.07 25.33 33.12 44.34 Z" fill="#eb9e34" stroke="#854a0e" stroke-width="1.45"/>
+  <path d="M 35.91 40.2 C 46.14 34.33 47.76 26.55 48.78 21.13 C 44.14 24.1 37.52 28.52 35.91 40.2 Z" fill="#ffe5ad" fill-opacity="0.48"/>
+  <path d="M 32 44 C 44.5 27.72 37.25 15.14 32 7 C 26.75 15.14 19.5 27.72 32 44 Z" fill="#f7c260" stroke="#854a0e" stroke-width="1.5"/>
+  <path d="M 32 39 C 37.8 27.56 34.44 18.72 32 13 C 29.56 18.72 26.2 27.56 32 39 Z" fill="#ffe5ad" fill-opacity="0.62"/>
+  <circle cx="32" cy="46" r="6" fill="#c97a1c" stroke="#854a0e" stroke-width="1.35"/>
+  <circle cx="31.04" cy="45.04" r="3.72" fill="#ffe5ad" fill-opacity="0.72"/>
+  <circle cx="30.32" cy="44.32" r="1.56" fill="#ffe5ad"/>
+</svg>

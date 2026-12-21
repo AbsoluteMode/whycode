@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 042 — Rose Double-Tier Camellia">
+  <path d="M 35 32 C 49.21 45.5 59.5 41.18 59.5 32 C 59.5 22.82 49.21 18.5 35 32 Z" fill="#f28cb9" fill-opacity="0.93" stroke="#7d224e" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 39 32 C 48.13 39.29 55.3 36.05 55.3 32 C 55.3 27.95 48.13 24.71 39 32 Z" fill="#ffcae1" fill-opacity="0.52"/>
+  <path d="M 32 35 C 18.5 49.21 22.82 59.5 32 59.5 C 41.18 59.5 45.5 49.21 32 35 Z" fill="#f28cb9" fill-opacity="0.93" stroke="#7d224e" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 39 C 24.71 48.13 27.95 55.3 32 55.3 C 36.05 55.3 39.29 48.13 32 39 Z" fill="#ffcae1" fill-opacity="0.52"/>
+  <path d="M 29 32 C 14.79 18.5 4.5 22.82 4.5 32 C 4.5 41.18 14.79 45.5 29 32 Z" fill="#f28cb9" fill-opacity="0.93" stroke="#7d224e" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 25 32 C 15.87 24.71 8.7 27.95 8.7 32 C 8.7 36.05 15.87 39.29 25 32 Z" fill="#ffcae1" fill-opacity="0.52"/>
+  <path d="M 32 29 C 45.5 14.79 41.18 4.5 32 4.5 C 22.82 4.5 18.5 14.79 32 29 Z" fill="#f28cb9" fill-opacity="0.93" stroke="#7d224e" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 25 C 39.29 15.87 36.05 8.7 32 8.7 C 27.95 8.7 24.71 15.87 32 25 Z" fill="#ffcae1" fill-opacity="0.52"/>
+  <path d="M 34.47 34.47 C 33.85 46.07 41.01 47.88 44.45 44.45 C 47.88 41.01 46.07 33.85 34.47 34.47 Z" fill="#de5f99" fill-opacity="0.92" stroke="#7d224e" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 36.24 36.24 C 36.42 42.53 40.39 43.83 42.11 42.11 C 43.83 40.39 42.53 36.42 36.24 36.24 Z" fill="#ffcae1" fill-opacity="0.55"/>
+  <path d="M 29.53 34.47 C 17.93 33.85 16.12 41.01 19.55 44.45 C 22.99 47.88 30.15 46.07 29.53 34.47 Z" fill="#de5f99" fill-opacity="0.92" stroke="#7d224e" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 27.76 36.24 C 21.47 36.42 20.17 40.39 21.89 42.11 C 23.61 43.83 27.58 42.53 27.76 36.24 Z" fill="#ffcae1" fill-opacity="0.55"/>
+  <path d="M 29.53 29.53 C 30.15 17.93 22.99 16.12 19.55 19.55 C 16.12 22.99 17.93 30.15 29.53 29.53 Z" fill="#de5f99" fill-opacity="0.92" stroke="#7d224e" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 27.76 27.76 C 27.58 21.47 23.61 20.17 21.89 21.89 C 20.17 23.61 21.47 27.58 27.76 27.76 Z" fill="#ffcae1" fill-opacity="0.55"/>
+  <path d="M 34.47 29.53 C 46.07 30.15 47.88 22.99 44.45 19.55 C 41.01 16.12 33.85 17.93 34.47 29.53 Z" fill="#de5f99" fill-opacity="0.92" stroke="#7d224e" stroke-width="1.25" stroke-linejoin="round"/>
+  <path d="M 36.24 27.76 C 42.53 27.58 43.83 23.61 42.11 21.89 C 40.39 20.17 36.42 21.47 36.24 27.76 Z" fill="#ffcae1" fill-opacity="0.55"/>
+  <circle cx="32" cy="32" r="5.8" fill="#ba3c76" stroke="#7d224e" stroke-width="1.35"/>
+  <circle cx="31.07" cy="31.07" r="3.6" fill="#ffcae1" fill-opacity="0.72"/>
+  <circle cx="30.38" cy="30.38" r="1.51" fill="#ffcae1"/>
+</svg>

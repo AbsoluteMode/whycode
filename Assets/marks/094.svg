@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 094 — Mint Open-Sinus Fleur-X">
+  <path d="M 32 36 C 26.23 43.68 29.57 49.61 32 53.45 C 34.43 49.61 37.77 43.68 32 36 Z" fill="#249477" stroke="#135e4b" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M 28 32 C 20.32 26.23 14.39 29.57 10.55 32 C 14.39 34.43 20.32 37.77 28 32 Z" fill="#249477" stroke="#135e4b" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M 32 28 C 37.77 20.32 34.43 14.39 32 10.55 C 29.57 14.39 26.22 20.32 32 28 Z" fill="#249477" stroke="#135e4b" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M 36 32 C 43.68 37.77 49.61 34.43 53.45 32 C 49.61 29.57 43.68 26.22 36 32 Z" fill="#249477" stroke="#135e4b" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M 34.12 34.12 C 38.03 43.38 41.35 57.39 51.45 51.45 C 57.39 41.35 43.38 38.03 34.12 34.12 Z" fill="#72debf" fill-opacity="0.93" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 36.95 36.95 C 39.7 42.96 43.08 51.1 48.48 48.48 C 51.1 43.08 42.96 39.7 36.95 36.95 Z" fill="#bff5e4" fill-opacity="0.52"/>
+  <path d="M 29.88 34.12 C 20.62 38.03 6.61 41.35 12.55 51.45 C 22.65 57.39 25.97 43.38 29.88 34.12 Z" fill="#72debf" fill-opacity="0.93" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 27.05 36.95 C 21.04 39.7 12.9 43.08 15.52 48.48 C 20.92 51.1 24.3 42.96 27.05 36.95 Z" fill="#bff5e4" fill-opacity="0.52"/>
+  <path d="M 29.88 29.88 C 25.97 20.62 22.65 6.61 12.55 12.55 C 6.61 22.65 20.62 25.97 29.88 29.88 Z" fill="#72debf" fill-opacity="0.93" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 27.05 27.05 C 24.3 21.04 20.92 12.9 15.52 15.52 C 12.9 20.92 21.04 24.3 27.05 27.05 Z" fill="#bff5e4" fill-opacity="0.52"/>
+  <path d="M 34.12 29.88 C 43.38 25.97 57.39 22.65 51.45 12.55 C 41.35 6.61 38.03 20.62 34.12 29.88 Z" fill="#72debf" fill-opacity="0.93" stroke="#135e4b" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 36.95 27.05 C 42.96 24.3 51.1 20.92 48.48 15.52 C 43.08 12.9 39.7 21.04 36.95 27.05 Z" fill="#bff5e4" fill-opacity="0.52"/>
+  <circle cx="32" cy="32" r="5.8" fill="#249477" stroke="#135e4b" stroke-width="1.35"/>
+  <circle cx="31.07" cy="31.07" r="3.6" fill="#bff5e4" fill-opacity="0.72"/>
+  <circle cx="30.38" cy="30.38" r="1.51" fill="#bff5e4"/>
+</svg>

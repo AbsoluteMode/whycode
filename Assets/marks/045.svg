@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 045 — Lime Crowned 4-Blade Rotor">
+  <path d="M 36 32 C 44.49 39.81 51.44 35.55 51.44 32 C 51.44 28.45 44.49 24.19 36 32 Z" fill="#729e24" stroke="#435e12" stroke-width="1.35"/>
+  <path d="M 32 36 C 24.19 44.49 28.45 51.44 32 51.44 C 35.55 51.44 39.81 44.49 32 36 Z" fill="#729e24" stroke="#435e12" stroke-width="1.35"/>
+  <path d="M 28 32 C 19.51 24.19 12.56 28.45 12.56 32 C 12.56 35.55 19.51 39.81 28 32 Z" fill="#729e24" stroke="#435e12" stroke-width="1.35"/>
+  <path d="M 32 28 C 39.81 19.51 35.55 12.56 32 12.56 C 28.45 12.56 24.19 19.51 32 28 Z" fill="#729e24" stroke="#435e12" stroke-width="1.35"/>
+  <path d="M 34.26 29.74 C 51.37 32.71 47.47 13.33 43.67 5.48 C 35.49 0 34.33 18.02 34.26 29.74 Z" fill="#9bc740" fill-opacity="0.92" stroke="#435e12" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 37.09 26.91 C 46.77 27.68 44.11 15.26 42.35 10.96 C 37.95 8.25 37.78 20.17 37.09 26.91 Z" fill="#e5fab5" fill-opacity="0.50"/>
+  <path d="M 34.26 34.26 C 31.29 51.37 50.67 47.47 58.52 43.67 C 64 35.49 45.98 34.33 34.26 34.26 Z" fill="#c0e66e" fill-opacity="0.92" stroke="#435e12" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 37.09 37.09 C 36.32 46.77 48.74 44.11 53.04 42.35 C 55.75 37.95 43.83 37.78 37.09 37.09 Z" fill="#e5fab5" fill-opacity="0.50"/>
+  <path d="M 29.74 34.26 C 12.63 31.29 16.53 50.67 20.33 58.52 C 28.51 64 29.67 45.98 29.74 34.26 Z" fill="#9bc740" fill-opacity="0.92" stroke="#435e12" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 26.91 37.09 C 17.23 36.32 19.89 48.74 21.65 53.04 C 26.05 55.75 26.22 43.83 26.91 37.09 Z" fill="#e5fab5" fill-opacity="0.50"/>
+  <path d="M 29.74 29.74 C 32.71 12.63 13.33 16.53 5.48 20.33 C 0 28.51 18.02 29.67 29.74 29.74 Z" fill="#c0e66e" fill-opacity="0.92" stroke="#435e12" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 26.91 26.91 C 27.68 17.23 15.26 19.89 10.96 21.65 C 8.25 26.05 20.17 26.22 26.91 26.91 Z" fill="#e5fab5" fill-opacity="0.50"/>
+  <circle cx="32" cy="32" r="5.8" fill="#729e24" stroke="#435e12" stroke-width="1.35"/>
+  <circle cx="31.07" cy="31.07" r="3.6" fill="#e5fab5" fill-opacity="0.72"/>
+  <circle cx="30.38" cy="30.38" r="1.51" fill="#e5fab5"/>
+</svg>

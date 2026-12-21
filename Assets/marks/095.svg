@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 095 — Teal Five-Ray Star-Lily">
+  <path d="M 32 29 C 40.1 18 35.4 9.5 32 4 C 28.6 9.5 23.9 18 32 29 Z" fill="#6ec8e3" fill-opacity="0.93" stroke="#124f66" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 25.2 C 36.05 17.98 33.7 12.41 32 8.8 C 30.3 12.41 27.95 17.98 32 25.2 Z" fill="#bcebf7" fill-opacity="0.52"/>
+  <path d="M 34.85 31.07 C 47.82 35.37 54.45 28.28 58.63 23.35 C 52.35 21.81 42.81 19.97 34.85 31.07 Z" fill="#6ec8e3" fill-opacity="0.93" stroke="#124f66" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 38.47 29.9 C 46.58 31.52 51.16 27.56 54.06 24.83 C 50.11 24.33 44.08 23.82 38.47 29.9 Z" fill="#bcebf7" fill-opacity="0.52"/>
+  <path d="M 33.76 34.43 C 33.68 48.08 42.47 52.2 48.46 54.65 C 47.98 48.2 46.78 38.57 33.76 34.43 Z" fill="#6ec8e3" fill-opacity="0.93" stroke="#124f66" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 36 37.5 C 36.96 45.72 42.14 48.85 45.64 50.77 C 44.89 46.85 43.51 40.96 36 37.5 Z" fill="#bcebf7" fill-opacity="0.52"/>
+  <path d="M 30.24 34.43 C 17.22 38.57 16.02 48.2 15.54 54.65 C 21.53 52.2 30.32 48.08 30.24 34.43 Z" fill="#6ec8e3" fill-opacity="0.93" stroke="#124f66" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 28 37.5 C 20.49 40.96 19.11 46.85 18.36 50.77 C 21.86 48.85 27.04 45.72 28 37.5 Z" fill="#bcebf7" fill-opacity="0.52"/>
+  <path d="M 29.15 31.07 C 21.19 19.97 11.65 21.81 5.37 23.35 C 9.55 28.28 16.18 35.37 29.15 31.07 Z" fill="#6ec8e3" fill-opacity="0.93" stroke="#124f66" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 25.53 29.9 C 19.92 23.82 13.89 24.33 9.94 24.83 C 12.84 27.56 17.42 31.52 25.53 29.9 Z" fill="#bcebf7" fill-opacity="0.52"/>
+  <circle cx="32" cy="32" r="9.47" fill="#217a99" stroke="#124f66" stroke-width="1.35"/>
+  <circle cx="32" cy="32" r="6.4" fill="#3ca3c4" stroke="#124f66" stroke-width="1.2"/>
+  <circle cx="30.98" cy="30.98" r="3.97" fill="#bcebf7" fill-opacity="0.74"/>
+  <circle cx="30.21" cy="30.21" r="1.66" fill="#bcebf7"/>
+</svg>

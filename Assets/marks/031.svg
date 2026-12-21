@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 031 — Rose Imperial Chalice Triad">
+  <path d="M 35.46 30 C 46.38 33.54 49.04 26.3 50.58 21.27 C 45.46 20.09 37.85 18.78 35.46 30 Z" fill="#ba3c76" stroke="#7d224e" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M 32 36 C 23.48 43.68 28.42 49.61 32 53.45 C 35.58 49.61 40.52 43.68 32 36 Z" fill="#ba3c76" stroke="#7d224e" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M 28.54 30 C 26.15 18.78 18.54 20.09 13.42 21.27 C 14.96 26.3 17.62 33.54 28.54 30 Z" fill="#ba3c76" stroke="#7d224e" stroke-width="1.35" stroke-linejoin="round"/>
+  <path d="M 32 29 C 37.58 19.69 48.74 7.44 32 4.5 C 15.26 7.44 26.42 19.69 32 29 Z" fill="#f28cb9" fill-opacity="0.93" stroke="#7d224e" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 32 25 C 35.41 18.81 40.37 10.66 32 8.7 C 23.63 10.66 28.59 18.81 32 25 Z" fill="#ffcae1" fill-opacity="0.52"/>
+  <path d="M 34.6 33.5 C 39.87 42.99 44.9 58.78 55.82 45.75 C 61.64 29.78 45.45 33.32 34.6 33.5 Z" fill="#f28cb9" fill-opacity="0.93" stroke="#7d224e" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 38.06 35.5 C 41.72 41.55 46.3 49.92 52.18 43.65 C 54.67 35.42 45.13 35.64 38.06 35.5 Z" fill="#ffcae1" fill-opacity="0.52"/>
+  <path d="M 29.4 33.5 C 18.55 33.32 2.36 29.78 8.18 45.75 C 19.1 58.78 24.13 42.99 29.4 33.5 Z" fill="#f28cb9" fill-opacity="0.93" stroke="#7d224e" stroke-width="1.45" stroke-linejoin="round"/>
+  <path d="M 25.94 35.5 C 18.87 35.64 9.33 35.42 11.82 43.65 C 17.7 49.92 22.28 41.55 25.94 35.5 Z" fill="#ffcae1" fill-opacity="0.52"/>
+  <circle cx="32" cy="32" r="9.47" fill="#ba3c76" stroke="#7d224e" stroke-width="1.35"/>
+  <circle cx="32" cy="32" r="6.4" fill="#de5f99" stroke="#7d224e" stroke-width="1.2"/>
+  <circle cx="30.98" cy="30.98" r="3.97" fill="#ffcae1" fill-opacity="0.74"/>
+  <circle cx="30.21" cy="30.21" r="1.66" fill="#ffcae1"/>
+</svg>

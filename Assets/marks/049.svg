@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="Mark 049 — Mint Pointed Orchid-Bow">
+  <path d="M 30.15 29.64 C 31.75 18.68 24.64 17.12 19.69 16.24 C 19.34 21.26 19.14 28.53 30.15 29.64 Z" fill="#249477" stroke="#135e4b" stroke-width="1.4"/>
+  <path d="M 33.85 29.64 C 44.86 28.53 44.66 21.26 44.31 16.24 C 39.36 17.12 32.25 18.68 33.85 29.64 Z" fill="#249477" stroke="#135e4b" stroke-width="1.4"/>
+  <path d="M 34 32 C 46.72 47.5 54.67 38.51 60.5 32 C 54.67 25.49 46.72 16.5 34 32 Z" fill="#72debf" stroke="#135e4b" stroke-width="1.5"/>
+  <path d="M 38 32 C 46.16 39.8 51.26 35.28 55 32 C 51.26 28.72 46.16 24.2 38 32 Z" fill="#bff5e4" fill-opacity="0.58"/>
+  <path d="M 30 32 C 17.28 16.5 9.33 25.49 3.5 32 C 9.33 38.51 17.28 47.5 30 32 Z" fill="#72debf" stroke="#135e4b" stroke-width="1.5"/>
+  <path d="M 26 32 C 17.84 24.2 12.74 28.72 9 32 C 12.74 35.28 17.84 39.8 26 32 Z" fill="#bff5e4" fill-opacity="0.58"/>
+  <circle cx="32" cy="32" r="9.18" fill="#249477" stroke="#135e4b" stroke-width="1.35"/>
+  <circle cx="32" cy="32" r="6.2" fill="#3ec29e" stroke="#135e4b" stroke-width="1.2"/>
+  <circle cx="31.01" cy="31.01" r="3.84" fill="#bff5e4" fill-opacity="0.74"/>
+  <circle cx="30.26" cy="30.26" r="1.61" fill="#bff5e4"/>
+</svg>

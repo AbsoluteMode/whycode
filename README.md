@@ -1,5 +1,7 @@
 # whycode
 
+> I’m in a bit of a creative rut with whycode right now.
+
 whycode is a native macOS app for coordinating coding agents on a shared
 project board. Assign tasks to Codex, Claude Code or Antigravity, inspect
 changes in separate Git worktrees and review pull requests on the board.
